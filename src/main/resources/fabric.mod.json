@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mymod",
+  "version": "1.0.0",
+  "name": "MyMod",
+  "description": "MyMod - Fullbright",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.mymod.MyModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
